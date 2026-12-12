@@ -17,7 +17,7 @@ This tool automates the entire mapping tools setup described in [this Steam guid
 
 ## Requirements
 
-* Windows 10 or newer
+* Windows 11 or newer
   * Older Windows versions may work, but aren't officially supported
   * For Linux, you may be able to run this in the same Wine prefix as your Windows tooling, but this remains untested as of now
 * Steam has to be installed, and logged in

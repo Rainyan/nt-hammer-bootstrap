@@ -10,7 +10,7 @@
 Only [the latest (non pre-release) release tag](https://github.com/Rainyan/nt-hammer-bootstrap/releases/latest) is supported at any time.
 Support includes both the binary .exe release, and its Python source code version.
 
-Only Windows 10 or newer is supported.
+Only Windows 11 or newer is supported.
 
 Python range of 3.12-3.15 is supported.
 

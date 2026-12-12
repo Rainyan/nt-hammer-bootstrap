@@ -12,7 +12,7 @@ Support includes both the binary .exe release, and its Python source code versio
 
 Only Windows 10 or newer is supported.
 
-Python range of 3.8-3.11 is supported.
+Python range of 3.12-3.15 is supported.
 
 ## Reporting a Vulnerability
 
